@@ -1,5 +1,7 @@
 # Parametric Scaling Law of Tuning Bias in Conformal Prediction
 
+[Project page](https://zenghao-stat.github.io/pages/tuning_bias/) · [ICML paper](https://proceedings.mlr.press/v267/zeng25e.html)
+
 This repository is the official implementation of [Parametric Scaling Law of Tuning Bias in Conformal Prediction](https://openreview.net/forum?id=jnJLZXSOin) at ICML 2025. 
 
 ## Overview
